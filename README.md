@@ -1,6 +1,6 @@
-# PROJEK PORTFOLIO ZAIN AHMAD FAHREZI
+# PROJEK PORTFOLIO GOURAB DUTTA
 
-Ini adalah proyek React yang dikembangkan menggunakan Vite — sebuah build tool modern dengan performa tinggi, dukungan Hot Module Replacement (HMR), dan waktu pengembangan yang cepat. Proyek ini menampilkan portfolio interaktif dengan elemen 3D dan animasi yang halus.
+Gourab is a passionate electronics and hardware innovator, currently a first-year engineering student at the Academy of Technology. He loves building futuristic projects using microcontrollers like ESP32, Arduino, and Raspberry Pi, combining hardware, software, AI, and robotics to transform creative ideas into practical solutions.
 
 > ⚠️ Proyek ini masih dalam **tahap pengembangan aktif**. Mohon tidak menyalin, menjiplak, atau mendistribusikan ulang sebagian atau seluruh isi proyek ini **tanpa mencantumkan sumber atau izin dari pembuat.**
 
@@ -29,8 +29,8 @@ Ini adalah proyek React yang dikembangkan menggunakan Vite — sebuah build tool
 1. **Clone repositori ini:**
 
    ```bash
-   git clone https://github.com/username/zain-portofolio.git
-   cd zain-portofolio
+   git clone https://github.com/gourab354/portfolio-gourab.git
+   cd portfolio-gourab
    ```
 
 2. **Install dependencies:**
@@ -65,7 +65,7 @@ Ini adalah proyek React yang dikembangkan menggunakan Vite — sebuah build tool
 
 ## ❗ Hak Cipta & Lisensi
 
-Proyek ini adalah karya asli milik **Zain Ahmad Fahrezi** dan hanya diperbolehkan untuk digunakan sebagai referensi pribadi.
+Proyek ini adalah karya asli milik **Gourab Dutta** dan hanya diperbolehkan untuk digunakan sebagai referensi pribadi.
 
 🚫 **Dilarang keras menjiplak, mengupload ulang, atau menggunakan sebagian/keseluruhan kode tanpa mencantumkan sumber atau tanpa izin.**
 
@@ -85,14 +85,12 @@ Terima kasih sudah menghargai karya pengembang! 🙏
 
 Jika kamu merasa proyek ini bermanfaat dan ingin memberikan dukungan:
 
-* 💳 **Dana:** 0896-0433-2830
-* 🏦 **Rekening BRI:** 0342 0107 8321 503 a.n. Zain Ahmad Fahrezi
-* 🅿️ **PayPal:** [paypal.me/zainahmadfahrezi](https://paypal.me/zainahmadfahrezi)
+* 🅿️ **PayPal:** [paypal.me/gourab354](https://paypal.me/gourab354)
 
-Setiap dukungan sangat berarti dan membantu saya untuk terus mengembangkan proyek-proyek open source lainnya. Terima kasih! 🙌
+Every support is highly appreciated and helps me build more open-source tech! 🙌
 
-## 🌐 Sosial Media
+## 🌐 Social Media
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/zainahmadfahrezi)
-* 📸 Instagram: [@zain.ahmadf](https://www.instagram.com/zain.ahmadf)
-* 🎥 TikTok: [@zainahmad.f](https://www.tiktok.com/@zainahmad.f)
+* 💼 [LinkedIn](https://www.linkedin.com/in/gourabdutta354/)
+* 📸 Instagram: [@user_cooked98](https://www.instagram.com/user_cooked98?igsh=Mmxma3p3NDl2bjk2)
+* 🎥 TikTok: [@user_cooked98](https://www.tiktok.com/@user_cooked98)

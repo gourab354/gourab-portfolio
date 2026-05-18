@@ -62,7 +62,7 @@ const dummyProjects = [
 ];
 
 // ===================================
-// DATA SERTIFIKAT ZAIN AHMAD FAHREZI
+// DATA SERTIFIKAT GOURAB DUTTA
 // ===================================
 const userCertificates = [
   {
@@ -83,8 +83,8 @@ const userCertificates = [
     title: "Junior Web Developer (BNSP)",
     issuer: "Badan Nasional Sertifikasi Profesi (BNSP)",
     date: "Sep 2024",
-    link: "/certificates/SERTIFIKAT BNSP JUNIOR WEB DEVELOPER ZAIN AHMAD FAHREZI.jpeg",
-    image: "/certificate-images/SERTIFIKAT BNSP JUNIOR WEB DEVELOPER ZAIN AHMAD FAHREZI.jpg",
+    link: "/certificates/SERTIFIKAT BNSP JUNIOR WEB DEVELOPER GOURAB DUTTA.jpeg",
+    image: "/certificate-images/SERTIFIKAT BNSP JUNIOR WEB DEVELOPER GOURAB DUTTA.jpg",
   },
   {
     title: "Belajar Membuat Front-End Web untuk Pemula",

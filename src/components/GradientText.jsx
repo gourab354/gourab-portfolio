@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 
 // Definisikan teks yang akan ditampilkan secara bergantian
-const TEXTS_TO_TYPE = ["Front End Developer", "3D Designer"];
+const TEXTS_TO_TYPE = ["Hardware Innovator", "Robotics & AI Maker", "Electronics Enthusiast", "Aspiring Entrepreneur"];
+
 
 // Komponen utama
 export default function LoopingGradientText({

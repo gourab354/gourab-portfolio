@@ -221,21 +221,21 @@ const Contact = () => {
     {
       name: 'GitHub',
       icon: <FaGithub />,
-      url: 'https://github.com/ZainAhmadF28',
+      url: 'https://github.com/gourab354',
       color: 'from-gray-600 to-gray-800',
       hoverColor: 'hover:shadow-gray-500/25'
     },
     {
       name: 'Instagram',
       icon: <FaInstagram />,
-      url: 'https://instagram.com/zain.ahmadf',
+      url: 'https://www.instagram.com/user_cooked98?igsh=Mmxma3p3NDl2bjk2',
       color: 'from-pink-500 to-purple-600',
       hoverColor: 'hover:shadow-pink-500/25'
     },
     {
       name: 'TikTok',
       icon: <SiTiktok />,
-      url: 'https://tiktok.com/@zain.ahmadf',
+      url: 'https://tiktok.com/@user_cooked98',
       color: 'from-black to-red-600',
       hoverColor: 'hover:shadow-red-500/25'
     }

@@ -1,7 +1,7 @@
 import React from 'react';
 
 const Skills = () => {
-  const skillsList = ['React', 'Javascript', 'Node.js', 'Tailwind'];
+  const skillsList = ['ESP32 & Arduino', 'Raspberry Pi', 'IoT & Robotics', 'Hardware Design', 'AI & Python', 'React & Web Tech'];
 
   return (
     <div className="flex flex-row flex-wrap gap-3 mt-6 justify-center md:justify-start w-full">

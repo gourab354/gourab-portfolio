@@ -12,6 +12,7 @@ import { ButtonMovingBorder } from '../components/MovingBorderButton';
 import ProjectSection from '../components/ProjectSection';
 import Contact from '../components/Contact';
 import { useTheme } from '../contexts/ThemeContext';
+import ErrorBoundary from '../components/ErrorBoundary';
 
 const Home = () => {
     const { theme } = useTheme();
@@ -79,19 +80,19 @@ const Home = () => {
                         <GradientText colors={["#40f2ffff", "#4079ff", "#40fffcff", "#4079ff", "#40f9ffff"]} animationSpeed={3} className="custom-class font-cascadia font-bold" />
                     </motion.div>
                     <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.55, ease: "easeOut" }}>
-                        <TextGenerateEffect words={'I craft responsive and visually engaging websites using React, Tailwind CSS, and modern web technologies.'} />
+                        <TextGenerateEffect words={'I am a passionate electronics and hardware innovator, combining hardware, software, AI, and robotics to transform creative ideas into practical solutions.'} />
                     </motion.div>
                     <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.7, delay: 0.7, ease: "easeOut" }}>
                         <Skills />
                     </motion.div>
                     <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 1.0, ease: "easeOut" }} className="flex flex-row gap-4 mt-8">
-                        <a href="https://github.com/ZainAhmadF28" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="group relative flex h-12 w-12 items-center justify-center rounded-full border dark:border-slate-700 border-slate-200 dark:bg-slate-900/[0.8] bg-white text-slate-600 dark:text-white transition-all duration-300 hover:border-cyan-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:shadow-md dark:hover:shadow-[0_0_24px_2px_#00ffdc]">
+                        <a href="https://github.com/gourab354" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="group relative flex h-12 w-12 items-center justify-center rounded-full border dark:border-slate-700 border-slate-200 dark:bg-slate-900/[0.8] bg-white text-slate-600 dark:text-white transition-all duration-300 hover:border-cyan-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:shadow-md dark:hover:shadow-[0_0_24px_2px_#00ffdc]">
                             <FaGithub className="h-6 w-6 dark:text-slate-400 text-slate-600 transition-all duration-300 group-hover:text-cyan-600 dark:group-hover:text-cyan-300" />
                         </a>
-                        <a href="https://instagram.com/zain.ahmadf" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile" className="group relative flex h-12 w-12 items-center justify-center rounded-full border dark:border-slate-700 border-slate-200 dark:bg-slate-900/[0.8] bg-white text-slate-600 dark:text-white transition-all duration-300 hover:border-cyan-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:shadow-md dark:hover:shadow-[0_0_24px_2px_#00ffdc]">
+                        <a href="https://www.instagram.com/user_cooked98?igsh=Mmxma3p3NDl2bjk2" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile" className="group relative flex h-12 w-12 items-center justify-center rounded-full border dark:border-slate-700 border-slate-200 dark:bg-slate-900/[0.8] bg-white text-slate-600 dark:text-white transition-all duration-300 hover:border-cyan-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:shadow-md dark:hover:shadow-[0_0_24px_2px_#00ffdc]">
                             <FaInstagram className="h-6 w-6 dark:text-slate-400 text-slate-600 transition-all duration-300 group-hover:text-cyan-600 dark:group-hover:text-cyan-300" />
                         </a>
-                        <a href="https://linkedin.com/in/zainahmadfahrezi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="group relative flex h-12 w-12 items-center justify-center rounded-full border dark:border-slate-700 border-slate-200 dark:bg-slate-900/[0.8] bg-white text-slate-600 dark:text-white transition-all duration-300 hover:border-cyan-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:shadow-md dark:hover:shadow-[0_0_24px_2px_#00ffdc]">
+                        <a href="https://www.linkedin.com/in/gourabdutta354/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="group relative flex h-12 w-12 items-center justify-center rounded-full border dark:border-slate-700 border-slate-200 dark:bg-slate-900/[0.8] bg-white text-slate-600 dark:text-white transition-all duration-300 hover:border-cyan-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:shadow-md dark:hover:shadow-[0_0_24px_2px_#00ffdc]">
                             <FaLinkedin className="h-6 w-6 dark:text-slate-400 text-slate-600 transition-all duration-300 group-hover:text-cyan-600 dark:group-hover:text-cyan-300" />
                         </a>
                     </motion.div>
@@ -100,7 +101,15 @@ const Home = () => {
                 {/* 3. Render Lanyard secara kondisional */}
                 <div className="hidden lg:flex flex-1 justify-center h-[600px] w-full order-first lg:order-none">
                     {is3dEnabled && (
+                      <ErrorBoundary fallback={
+                        <div className="flex flex-col items-center justify-center p-8 rounded-3xl dark:bg-slate-900/50 bg-white border dark:border-white/10 border-slate-200 text-center w-full max-w-sm h-[500px] dark:shadow-[0_8px_32px_0_rgba(0,255,220,0.1)] shadow-xl backdrop-blur-md">
+                          <img src="/src/assets/images/GOURABFIX.png" alt="Gourab Dutta" className="w-48 h-48 rounded-full border-4 dark:border-cyan-400 border-cyan-600 object-cover shadow-2xl mb-6 hover:scale-105 transition-transform duration-300" />
+                          <h4 className="text-xl font-bold dark:text-cyan-300 text-cyan-700 font-cascadia mb-2">Gourab Dutta</h4>
+                          <p className="text-sm dark:text-slate-400 text-slate-500 font-cascadia">Hardware & Electronics Innovator</p>
+                        </div>
+                      }>
                         <Lanyard position={[0, 0, 15]} gravity={[0, -40, 0]} fov={18} transparent={true} />
+                      </ErrorBoundary>
                     )}
                 </div>
             </section>
@@ -140,7 +149,17 @@ const Home = () => {
                             className="md:w-1/3 flex justify-center"
                         >
                             <div className="w-full h-[420px] md:h-[530px] flex items-center justify-center">
+                              <ErrorBoundary fallback={
+                                <div className="relative group overflow-hidden rounded-3xl p-6 dark:bg-[#110a24]/60 bg-white border dark:border-cyan-500/20 border-cyan-200 w-full max-w-sm h-[400px] flex flex-col items-center justify-center text-center shadow-xl dark:shadow-[0_8px_32px_0_rgba(64,121,255,0.1)]">
+                                  <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-emerald-500/5 opacity-50"></div>
+                                  <img src="/src/assets/images/GOURABFIX.png" alt="Gourab Dutta" className="w-40 h-40 rounded-2xl object-cover border-2 dark:border-[#00ffdc] border-cyan-600 shadow-lg mb-6 group-hover:scale-105 transition-all duration-500" />
+                                  <h4 className="text-xl font-bold dark:text-white text-slate-900 font-moderniz">GOURAB DUTTA</h4>
+                                  <p className="text-sm dark:text-cyan-300 text-cyan-700 font-cascadia mt-1 font-bold">IoT & Robotics Maker</p>
+                                  <p className="text-xs dark:text-slate-400 text-slate-500 font-cascadia mt-2 max-w-xs">Academy of Technology First-Year Student</p>
+                                </div>
+                              }>
                                 <Spline scene="https://prod.spline.design/FcZ66SFMX1YbF-0I/scene.splinecode" />
+                              </ErrorBoundary>
                             </div>
                         </motion.div>
                     )}
@@ -153,9 +172,15 @@ const Home = () => {
                         className={`dark:text-white text-slate-800 text-center md:text-left px-4 md:px-8 transition-all duration-700 ${is3dEnabled ? 'md:w-1/2' : 'md:w-2/3'}`}
                     >
                         <p className="text-2xl dark:text-gray-300 text-slate-500 font-moderniz my" style={{ textShadow: theme === 'dark' ? "2px 2px 0 #000754, 4px 4px 0 #4079ff, 0 4px 12px #40ffaa, 0 1px 0 #00ffdc" : "none" }}>Hello, I'm</p>
-                        <h3 className="text-4xl font-bold dark:text-white text-slate-900 my-2 font-moderniz" style={{ textShadow: theme === 'dark' ? "2px 2px 0 #000754, 4px 4px 0 #4079ff, 0 4px 12px #40ffaa, 0 1px 0 #00ffdc" : "none" }}>Zain Ahmad Fahrezi</h3>
+                        <h3 className="text-4xl font-bold dark:text-white text-slate-900 my-2 font-moderniz" style={{ textShadow: theme === 'dark' ? "2px 2px 0 #000754, 4px 4px 0 #4079ff, 0 4px 12px #40ffaa, 0 1px 0 #00ffdc" : "none" }}>Gourab Dutta</h3>
                         <p className="dark:text-white/80 text-slate-600 leading-relaxed mt-4 font-cascadia text-justify">
-                            Saya adalah mahasiswa Teknik Informatika di Universitas Indo Global Mandiri Palembang yang memiliki minat besar dalam pengembangan Full Stack dan teknologi web modern. Saya selalu bersemangat untuk belajar hal baru dan menciptakan solusi digital yang inovatif.
+                            Gourab is a passionate electronics and hardware innovator, currently a first-year engineering student at the Academy of Technology. He loves building futuristic projects using microcontrollers like ESP32, Arduino, and Raspberry Pi, combining hardware, software, AI, and robotics to transform creative ideas into practical solutions.
+                        </p>
+                        <p className="dark:text-white/80 text-slate-600 leading-relaxed mt-4 font-cascadia text-justify">
+                            From developing AI-powered voice assistants and robotics systems to designing wearable health-tech concepts and hackathon-ready inventions, Gourab is constantly exploring new ways to solve real-world problems through technology. He is deeply curious, highly creative, and driven by an entrepreneurial mindset, with the ambition to build impactful products and launch his own startup in the future.
+                        </p>
+                        <p className="dark:text-white/80 text-slate-600 leading-relaxed mt-4 font-cascadia text-justify">
+                            In short, Gourab is a maker, inventor, and aspiring entrepreneur who is passionate about creating innovative technology that can make a meaningful difference.
                         </p>
                         <div className="my-6 dark:bg-slate-900/50 bg-slate-50 border-l-4 dark:border-[#00ffdc] border-cyan-600 p-4 rounded-r-lg italic dark:text-white/70 text-slate-700 font-cascadia dark:shadow-none shadow-md">
                             "Whoever strives shall succeed."
@@ -201,7 +226,7 @@ const Home = () => {
             </section>
 
             <footer className="py-12 pb-16 text-center text-gray-400 dark:bg-gradient-to-t dark:from-slate-900/50 dark:to-transparent bg-gradient-to-t from-slate-100/50 to-transparent">
-                <div className="text-sm">© {new Date().getFullYear()} Zain Ahmad Fahrezi. All rights reserved.</div>
+                <div className="text-sm">© {new Date().getFullYear()} Gourab Dutta. All rights reserved.</div>
                 <div className="text-xs mt-2">Built with <span className="text-red-500">♥</span> using React, Tailwind CSS, and Framer Motion.</div>
             </footer>
         </motion.div>

@@ -79,18 +79,39 @@ function Band({ maxSpeed = 50, minSpeed = 0 }) {
     }
     if (fixed.current) {
       [j1, j2].forEach((ref) => {
-        if (!ref.current.lerped) ref.current.lerped = new THREE.Vector3().copy(ref.current.translation());
-        const clampedDistance = Math.max(0.1, Math.min(1, ref.current.lerped.distanceTo(ref.current.translation())));
-        ref.current.lerped.lerp(ref.current.translation(), delta * (minSpeed + clampedDistance * (maxSpeed - minSpeed)));
+        if (ref.current) {
+          const translation = ref.current.translation();
+          if (translation) {
+            if (!ref.current.lerped) ref.current.lerped = new THREE.Vector3().copy(translation);
+            const clampedDistance = Math.max(0.1, Math.min(1, ref.current.lerped.distanceTo(translation)));
+            ref.current.lerped.lerp(translation, delta * (minSpeed + clampedDistance * (maxSpeed - minSpeed)));
+          }
+        }
       });
-      curve.points[0].copy(j3.current.translation());
-      curve.points[1].copy(j2.current.lerped);
-      curve.points[2].copy(j1.current.lerped);
-      curve.points[3].copy(fixed.current.translation());
-      band.current.geometry.setPoints(curve.getPoints(32));
-      ang.copy(card.current.angvel());
-      rot.copy(card.current.rotation());
-      card.current.setAngvel({ x: ang.x, y: ang.y - rot.y * 0.25, z: ang.z });
+
+      if (j3.current && j2.current?.lerped && j1.current?.lerped && fixed.current) {
+        const j3Translation = j3.current.translation();
+        const fixedTranslation = fixed.current.translation();
+        if (j3Translation && fixedTranslation) {
+          curve.points[0].copy(j3Translation);
+          curve.points[1].copy(j2.current.lerped);
+          curve.points[2].copy(j1.current.lerped);
+          curve.points[3].copy(fixedTranslation);
+          if (band.current?.geometry) {
+            band.current.geometry.setPoints(curve.getPoints(32));
+          }
+        }
+      }
+
+      if (card.current) {
+        const angvel = card.current.angvel();
+        const rotation = card.current.rotation();
+        if (angvel && rotation) {
+          ang.copy(angvel);
+          rot.copy(rotation);
+          card.current.setAngvel({ x: ang.x, y: ang.y - rot.y * 0.25, z: ang.z });
+        }
+      }
     }
   });
 
